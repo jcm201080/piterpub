@@ -1,0 +1,64 @@
+@media screen and (max-width:800px){
+.contenedor{
+    position: static;
+    height: auto;
+}
+.textos{
+    position: absolute;
+    margin: 100px 0;
+    font-size: 34px;
+}
+.contenedor .menu{
+    text-align: center;
+}
+.menu a{
+    margin: 10px 20px;
+}
+.nombre1{
+    font-size: 30px;
+}
+.nombre1 h3{
+    font-size: 10px;
+}
+.foto{
+    width: 100%;
+    position: relative;
+}
+.articulo{
+    position: relative;
+    width: 100%;
+    top: -50px;
+    transform: translate(0px, 0);
+}
+.main .menu{
+    padding-top: 300px;
+}
+.menu article{
+    width: 100%;
+}
+.fotos{
+    width: 50%;
+}
+.mapa{
+    width: 80%;
+    margin:auto ;
+}
+}
+
+@media screen and (max-width: 400px) {
+    .acerca-de article h3{
+        font-size: 34px;
+        margin-bottom: 10px;
+    }
+    .nombre,.precio{
+        font-size: 16px;
+        line-height: 16px;
+    }
+    .direccion{
+        margin-bottom: 15px;
+    }
+    .direccion, .horarios{
+        width: 100%;
+        text-align: center;
+    }
+}

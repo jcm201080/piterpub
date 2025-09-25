@@ -1,0 +1,20 @@
+.galeria{
+    overflow: hidden;
+}
+
+.fotos{
+    width: 25%;
+    float: left;
+}
+.fotos img{
+    width: 100%;
+    height: 200px;
+    vertical-align: top;
+    opacity: .8;
+}
+.fotos img:hover{
+    opacity: 1;
+    -webkit-transition: all .3s ease ;
+    -o-transition: all .3s ease ;
+    transition: all .3s ease ;
+}
